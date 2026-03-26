@@ -172,27 +172,22 @@ Resultados Esperados
 
 Función vectorial
 
-
 $$\begin{bmatrix} - \omega \left(\epsilon x + \omega y + \omega z\right) \\ \omega z \left(\epsilon + \eta \left(- z^{2} + 1 - \frac{x^{2}}{\omega^{2}}\right)\right) \\ 1.0 x \end{bmatrix}$$
 
 Jacobiano de la función vectorial
-
 
 $$\begin{bmatrix} - \epsilon \omega & - \omega^{2} & - \omega^{2} \\ - \frac{2 \eta x z}{\omega} & 0 & \epsilon \omega - 3 \eta \omega z^{2} + \eta \omega - \frac{\eta x^{2}}{\omega} \\ 1.0 & 0 & 0 \end{bmatrix}$$
 
 Puntos fijos
 
-
 $$( 0.0, 0.0, 0.0), ( 0.0, - \sqrt{\frac{\epsilon + \eta}{\eta}}, \sqrt{\frac{\epsilon + \eta}{\eta}}), ( 0.0, \sqrt{\frac{\epsilon + \eta}{\eta}}, - \sqrt{\frac{\epsilon + \eta}{\eta}})$$
 
 Polinomios Característicos
 
+$$\text{PurePoly}( 1.0 \lambda^{3} + 1.0 \lambda^{2} + 4.0 \lambda - 6.4, \lambda, domain=\mathbb{R} )$$
 
-$$\operatorname{PurePoly}( 1.0 \lambda^{3} + 1.0 \lambda^{2} + 4.0 \lambda - 6.4, \lambda, domain=\mathbb{R} )$$
-
-$$\operatorname{PurePoly}( 1.0 \lambda^{3} + 1.0 \lambda^{2} + 4.0 \lambda + 12.8, \lambda, domain=\mathbb{R} )$$
+$$\text{PurePoly}( 1.0 \lambda^{3} + 1.0 \lambda^{2} + 4.0 \lambda + 12.8, \lambda, domain=\mathbb{R} )$$
 
 Muestra de Integración Numérica
-
 
 $$\begin{bmatrix} 3.0000\times 10^{-01} & 2.9988\times 10^{-01} & \dots & -1.5559\times 10^{+00} \\ -5.0000\times 10^{-02} & -5.0000\times 10^{-02} & \dots & 1.6256\times 10^{-01} \\ 0.0000\times 10^{00} & 2.9994\times 10^{-04} & \dots & 8.6628\times 10^{-02} \end{bmatrix}$$
